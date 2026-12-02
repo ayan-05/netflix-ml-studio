@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy
+scipy
+scikit-learn>=1.3
+xgboost
+statsmodels
+matplotlib
+seaborn
+streamlit
+jupyter
+nbconvert
