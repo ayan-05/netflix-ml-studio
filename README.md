@@ -18,7 +18,7 @@ src/common.py                cleaning + shared helpers
 src/recommender.py           Task 1 engine (used by notebook and app)
 notebooks/                   00 EDA · 01 Task1 · 03 Task3 · 04 Task4 · 05 Task5 (executed, with outputs)
 app/app.py                   Streamlit demo
-reports/figures/             all charts (use as submission screenshots)
+reports/figures/             all charts (evaluation plots and exploratory figures)
 ```
 
 ## Run it
